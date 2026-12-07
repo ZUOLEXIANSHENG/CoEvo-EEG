@@ -1,0 +1,10 @@
+{
+  "candidate-0004": {
+    "relative_origin": "experiments\\tusl-accuracy-v2\\run-20261027-001\\tusl\\search\\candidates\\candidate-0004\\model.py",
+    "sha256": "6871f83768c975be9d3dc2ba3f758a766259a14bf9eaad716f0d5033ec091847"
+  },
+  "candidate-0008": {
+    "relative_origin": "experiments\\tusl-accuracy-v2\\run-20261027-001\\tusl\\search\\candidates\\candidate-0008\\model.py",
+    "sha256": "6482e070920273f1125b5a52cbb448b328dc4250815cb4c3c0f5e6007d55325f"
+  }
+}

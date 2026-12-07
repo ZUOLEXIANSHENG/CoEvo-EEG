@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "type":"object","additionalProperties":false,
+ "required":["observation","diagnosis","forecast","files"],
+ "properties":{
+  "observation":{"type":"string","minLength":1},
+  "diagnosis":{"type":"string","minLength":1},
+  "edit_set":{"type":"array","minItems":1,"maxItems":4,"uniqueItems":true,
+  "items":{"enum":["a","loss","r","p"]}},
+  "forecast":{"type":"object","additionalProperties":false,
+  "required":["observable","reference","horizon","direction","threshold"],
+  "properties":{
+  "observable":{"type":"string","minLength":1},
+  "reference":{"type":"string","minLength":1},
+  "horizon":{"type":"string","minLength":1},
+  "direction":{"enum":["increase","decrease","within"]},
+  "threshold":{"type":"number"}}},
+  "files":{"type":"object","minProperties":1,"additionalProperties":false,
+  "properties":{
+  "architecture.py":{"type":"string","maxLength":56000},
+  "loss.py":{"type":"string","maxLength":56000},
+  "recipe.json":{"type":"string","maxLength":10000},
+  "transform.json":{"type":"string","maxLength":10000}}}}}
